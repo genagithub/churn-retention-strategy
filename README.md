@@ -1,9 +1,9 @@
 ### 📊 Asignación financiera para retención de clientes en riesgo de churn
 
 #### 🎯 Contexto del problema de negocio
-La falta de visibilidad sobre los ciclos de compra en el modelo transaccional de la empresa genera gastos imprevistos y pérdidas silenciosas de facturación, al no existir un mecanismo para detectar cuándo un cliente abandona la plataforma de manera definitiva. 
+La falta de visibilidad sobre los ciclos de compra y el comportamiento de la cartera genera pérdidas silenciosas de facturación y gastos de retención poco eficientes, al no contar con alertas tempranas de abandono definitivo (churn).
 
-A través de la explotación del histórico de transacciones del CRM corporativo y de las métricas de rendimiento y costo que el equipo de Marketing otorgó de forma colaborativa, el objetivo es predecir los cambios en el comportamiento comercial y determinar los sectores de beneficio en riesgo de abandono grave, permitiendo anticipar el enfriamiento de las cuentas y coordinar esfuerzos de retención estructurados. 
+Integrando el histórico transaccional del CRM con métricas de costos y rendimiento aportadas por Marketing, el objetivo es anticipar la caída en la actividad comercial e identificar los segmentos de mayor margen en riesgo crítico con el fin de auditar campañas de retención focalizadas y rentables antes de que la cuenta se pierda.
 
 --- 
 
