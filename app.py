@@ -160,11 +160,11 @@ html.A(href="https://github.com/genagithub/proyecto-1/blob/main/README.md", chil
 html.Div(id="kpi_div", className="e1_kpi_div", children=[
     html.Div(id="kpi_1", className="e1_kpi", children=[
         html.H2("Cartera en riesgo crítico"),
-        html.P(pct_text)
+        html.P(pct_text, style={"font-size":"1em"})
     ]),
     html.Div(id="kpi_2", className="e1_kpi", children=[
         html.H2("Ingresos futuros en riesgo"),
-        html.P(revenue_text)
+        html.P(revenue_text, style={"font-size":"1em"})
     ])
 ]),
 html.Div(id="dashboard", className="e1_dashboard", children=[
