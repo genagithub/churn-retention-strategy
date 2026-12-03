@@ -157,17 +157,17 @@ server = app.server
 
 app.layout = html.Div(id="body", className="e1_body", children=[
 html.A(href="https://github.com/genagithub/proyecto-1/blob/main/README.md", children=[html.H1("Análisis prescriptivo de Churn Rate", id="title", className="e1_title")]),
-html.Div(id="dashboard", className="e1_dashboard", children=[
-    html.Div(id="kpi_div", className="e1_kpi_div", children=[
-        html.Div(id="kpi_1", className="e1_kpi", children=[
-            html.H2("Cartera en riesgo crítico"),
-            html.P(pct_text)
-        ]),
-        html.Div(id="kpi_2", className="e1_kpi", children=[
-            html.H2("Ingresos futuros en riesgo"),
-            html.P(revenue_text)
-        ])
+html.Div(id="kpi_div", className="e1_kpi_div", children=[
+    html.Div(id="kpi_1", className="e1_kpi", children=[
+        html.H2("Cartera en riesgo crítico"),
+        html.P(pct_text)
     ]),
+    html.Div(id="kpi_2", className="e1_kpi", children=[
+        html.H2("Ingresos futuros en riesgo"),
+        html.P(revenue_text)
+    ])
+]),
+html.Div(id="dashboard", className="e1_dashboard", children=[
     html.Div(id="graph_div_1", className="e1_graph_div", children=[
         html.Div(id="dropdown_div_1", className="e1_dropdown_div", children=[
             dcc.Dropdown(id="dropdown_1", className="e1_dropdown",
