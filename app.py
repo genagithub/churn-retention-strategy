@@ -143,12 +143,31 @@ top_5_customers = top_5_customers.sort_values(by="VEN", ascending=False).head(5)
 
 color_strategy = {"0": "#2ecc71", "1": "#f1c40f", "2": "#e74c3c"}
 
+total_customers = len(df_model)
+df_high_risk = df_model[df_model["Target"] == 2]
+
+pct_risk = (len(df_high_risk) / total_customers) * 100
+revenue_risk = df_high_risk["TotalExpenditure"].sum()
+
+pct_text = f"{pct_risk:.1f}%"
+revenue_text = f"${revenue_risk:.1f}"
+
 app = dash.Dash(__name__)
 server = app.server
 
 app.layout = html.Div(id="body", className="e1_body", children=[
 html.A(href="https://github.com/genagithub/proyecto-1/blob/main/README.md", children=[html.H1("Análisis prescriptivo de Churn Rate", id="title", className="e1_title")]),
 html.Div(id="dashboard", className="e1_dashboard", children=[
+    html.Div(id="kpi_div", className="e1_kpi_div", children=[
+        html.Div(id="kpi_1", className="e1_kpi", children=[
+            html.H2("Cartera en riesgo crítico"),
+            html.P(pct_text)
+        ]),
+        html.Div(id="kpi_2", className="e1_kpi", children=[
+            html.H2("Ingresos futuros en riesgo"),
+            html.P(revenue_text)
+        ])
+    ]),
     html.Div(id="graph_div_1", className="e1_graph_div", children=[
         html.Div(id="dropdown_div_1", className="e1_dropdown_div", children=[
             dcc.Dropdown(id="dropdown_1", className="e1_dropdown",
