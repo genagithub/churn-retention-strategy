@@ -25,13 +25,13 @@ La solución traduce la problemática comercial en un entorno analítico control
 ---
 
 #### 🚀 Solución analítica: Plataforma prescriptiva CRM
-el resultado final es una herramienta interactiva e informativa que transforma las predicciones estadísticas en acciones comerciales automatizadas, permitiendo a los directivos auditar el riesgo y controlar el presupuesto en tiempo real:
+el resultado final es una herramienta que transforma las predicciones estadísticas en acciones comerciales automatizadas, permitiendo a los directivos auditar el riesgo y controlar el presupuesto en tiempo real:
 
 - **Dashboard interactivo:** Interfaz ejecutiva con selectores dinámicos para explorar el volumen de clientes, monitorear correlaciones críticas y visualizar las fronteras de decisión del modelo.
 - **Motor prescriptivo de asignación financiera:** Modelo que calcula el Valor Esperado Neto (VEN) por cuenta, aprobando o rechazando la inversión publicitaria según el retorno de inversión esperado.
-- **Priorización automatizada de cuentas (Grid CRM):** Matriz analítica que extrae dinámicamente el Top 5 de clientes de alto valor en riesgo inminente para dirigir campañas de fidelización de pauta pagada o venta consultiva.
+- **Priorización automatizada de cuentas (Grid CRM):** A través de una matriz analítica se extrae una muestra del Top 5 de clientes de alto valor en riesgo inminente para dirigir campañas de fidelización de pauta pagada o venta consultiva.
 
 ---
 
 #### 📌 Propósito: Impacto directo
-- **Pauta quirúrgica:** Su integración en los sistemas de gestión de clientes (CRM) y plataformas de marketing habilitará una estrategia de mitigación predictiva del riesgo de deserción (churn). La solución opera como un motor de asignación prescriptiva de capital que restringe los incentivos financieros y las campañas de pago únicamente a las cuentas viables y de alto valor estratégico, erradicando por completo el desperdicio presupuestario en segmentos no rentables y transformando la retención de clientes en una disciplina de inversión de precisión que asegura un retorno económico positivo y maximiza el valor de vida del cliente (Lifetime Value) para la organización.
+- **Pauta quirúrgica:** Su integración en los sistemas de gestión de clientes (CRM) y plataformas de Marketing habilita una estrategia mensual (batch) sobre clientes con al menos 6 meses de antigüedad, recalculando variables RFM para actualizar el ranking de Valor Esperado Neto (VEN). La solución opera como un motor de asignación prescriptiva de capital que restringe los incentivos financieros y campañas pagas únicamente a cuentas rentables y de alto valor estratégico, eliminando asi el desperdicio presupuestario en segmentos no viables y maximiza el valor de vida del cliente (LTV) con retorno positivo asegurado.
