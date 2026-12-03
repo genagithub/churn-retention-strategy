@@ -159,12 +159,12 @@ app.layout = html.Div(id="body", className="e1_body", children=[
 html.A(href="https://github.com/genagithub/proyecto-1/blob/main/README.md", children=[html.H1("Retención estatégica de clientes (riesgo de Churn)", id="title", className="e1_title")]),
 html.Div(id="kpi_div", className="e1_kpi_div", children=[
     html.Div(id="kpi_1", className="e1_kpi", children=[
-        html.H2("Cartera en riesgo crítico"),
+        html.H2("Cartera en riesgo crítico", style={"margin":"0"}),
         html.P(pct_text, style={"font-size":"1em"})
     ]),
     html.Div(id="kpi_2", className="e1_kpi", children=[
-        html.H2("Ingresos futuros en riesgo"),
-        html.P(revenue_text, style={"font-size":"1em"})
+        html.H2("Ingresos futuros en riesgo", style={"margin":"0"}),
+        html.P(revenue_text, style={"font-size":"1em","margin":"0"})
     ])
 ]),
 html.Div(id="dashboard", className="e1_dashboard", children=[
