@@ -255,7 +255,7 @@ def update_dashboard(slct_var_histogram, slct_var_barchart):
     )
 
     df_model["Range"] = pd.qcut(df_model[slct_var_barchart], q=3).astype(str)
-    df_grouped = (df_model.groupby(["Target", "Range"]).size().reset_index(name="Customers"))
+    df_grouped = (df_model.groupby(["Target", "Ranged"]).size().reset_index(name="Customers"))
     
     barchart = px.bar(
         df_grouped,
