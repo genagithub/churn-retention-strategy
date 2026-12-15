@@ -1,0 +1,127 @@
+.e1_body  {
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center
+}
+.e1_kpi_div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    margin: 20px 0 30px 0;
+    padding: 0;
+}
+.e1_kpi{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 30px;
+    padding: 0;
+    align-items: center;
+    background-color: white;
+    box-shadow: #000000 4px 4px 15px 0px;
+    text-align: center;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+a{
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+}
+.e1_title {
+    color: white;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px  1px 0 #000, 1px  1px 0 #000;
+    text-align:center;
+    font-family:"no-roboto", sans-serif;    
+    font-size: 2em;
+    margin-bottom: 25px;
+}
+.e1_title:hover{
+    cursor:pointer;
+}
+.e1_dashboard {
+    width: 85%;
+    height: 480px;
+    box-shadow: #000000 4px 4px 15px 0px;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    margin-bottom: 25px;
+}
+.e1_graph_div{
+    width:50%;
+    height: 100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items:center;
+    margin:0 20px;
+}
+.e1_dropdown_div {
+    margin: 7px 0 2px 7px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    align-items: center;
+}
+.e1_dropdown{
+    width:180px;
+}
+.e1_graph {
+    width: 100%;
+    height:90%;;
+}
+.e1_div_prescriptive{
+    background-color: white;
+    box-shadow: #000000 4px 4px 15px 0px;
+    width: 50%;
+    height: 500px;
+    padding: 15px 0; 
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family:"no-roboto", sans-serif;
+}
+.e1_txt {
+    font-family:"no-roboto", sans-serif;  
+    font-weight: bold;
+    margin: 2px 0;
+}
+.e1_matrix {
+    display: grid;
+    grid-template-columns: auto 1fr 1fr 1fr; 
+    gap: 1px; 
+    background-color: #f4f6f7;
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin-top: 5px;
+}
+.e1_header {
+    font-weight: bold;
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+.e1_cell {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eeeded;
+    font-family: sans-serif;
+    font-size: 14px;
+}
