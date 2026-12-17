@@ -156,7 +156,10 @@ app = dash.Dash(__name__)
 server = app.server
 
 app.layout = html.Div(id="body", className="e1_body", children=[
-html.A(href="https://github.com/genagithub/proyecto-1/blob/main/README.md", children=[html.H1("Retención estatégica de clientes (riesgo de Churn)", id="title", className="e1_title")]),
+    html.Div(id="div_title", className="e1_div_title", children=[
+        html.H1("Retención estatégica de clientes (riesgo de Churn)", id="title", className="e1_title"), 
+        html.Span("—", className="e1_span"), 
+        html.A("Documentación📖", href="https://github.com/genagithub/proyecto-1/blob/main/README.md", target="_blank", id="link", className="e1_link")]),
 html.Div(id="kpi_div", className="e1_kpi_div", children=[
     html.Div(id="kpi_1", className="e1_kpi", children=[
         html.H2("Cartera en riesgo crítico", style={"margin":"0"}),
