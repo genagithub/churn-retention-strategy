@@ -25,13 +25,13 @@ La solución traduce la problemática comercial en un entorno analítico control
 ---
 
 #### 🚀 Solución analítica: Plataforma prescriptiva CRM
-el resultado final es una herramienta que transforma las predicciones estadísticas en acciones comerciales automatizadas, permitiendo a los directivos auditar el riesgo y controlar el presupuesto en tiempo real:
+El resultado final es una aplicación interactiva que transforma las predicciones estadísticas en acciones comerciales automatizadas, permitiendo a los equipos comerciales auditar el riesgo y controlar el presupuesto de retención:
 
 - **Dashboard interactivo:** Interfaz ejecutiva con selectores dinámicos para explorar el volumen de clientes, monitorear correlaciones críticas y visualizar las fronteras de decisión del modelo.
-- **Motor prescriptivo de asignación financiera:** Modelo que calcula el Valor Esperado Neto (VEN) por cuenta, aprobando o rechazando la inversión publicitaria según el retorno de inversión esperado.
-- **Priorización automatizada de cuentas (Grid CRM):** A través de una matriz analítica se extrae una muestra del Top 5 de clientes de alto valor en riesgo inminente para dirigir campañas de fidelización de pauta pagada o venta consultiva.
+- **Motor prescriptivo de asignación financiera:** Regla de decisión que calcula el Valor Esperado Neto (VEN) por cuenta, aprobando o rechazando la inversión en incentivos según el retorno financiero proyectado.
+- **Priorización automatizada de cuentas (Grid CRM):** A través de una matriz analítica se extrae una muestra del top 5 de clientes de alto valor en riesgo inminente para dirigir campañas de fidelización de pauta pagada o venta consultiva.
 
 ---
 
 #### 📌 Propósito: Impacto directo
-- **Pauta quirúrgica:** Su integración en los sistemas de gestión de clientes (CRM) y plataformas de Marketing habilita una estrategia mensual (batch) sobre clientes con al menos 6 meses de antigüedad, recalculando variables RFM para actualizar el ranking de Valor Esperado Neto (VEN). La solución opera como un motor de asignación prescriptiva de capital que restringe los incentivos financieros y campañas pagas únicamente a cuentas rentables y de alto valor estratégico, eliminando asi el desperdicio presupuestario en segmentos no viables y maximiza el valor de vida del cliente (LTV) con retorno positivo asegurado.
+- **Pauta quirúrgica:** Integrado en los flujos de gestión de clientes (CRM) y Marketing, habilita una ejecución mensual (batch) sobre cuentas con al menos 6 meses de antigüedad, recalculando variables RFM para actualizar el ranking de Valor Esperado Neto (VEN). La aplicación opera como un filtro prescriptivo de capital que restringe los incentivos financieros y campañas pagas únicamente a cuentas rentables, eliminando así el desperdicio presupuestario en segmentos no viables y maximizando el valor de vida del cliente (LTV).
