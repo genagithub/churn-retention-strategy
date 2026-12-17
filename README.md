@@ -25,9 +25,9 @@ La solución traduce la problemática comercial en un entorno analítico control
 ---
 
 #### 🚀 Solución analítica: Plataforma prescriptiva CRM
-El resultado final es una aplicación interactiva que transforma las predicciones estadísticas en acciones comerciales automatizadas, permitiendo a los equipos comerciales auditar el riesgo y controlar el presupuesto de retención:
+El resultado final es una aplicación interactiva que transforma las predicciones estadísticas en acciones comerciales automatizada, presentando los resultados mediante una interfaz ejecutiva estructurada en tres funcionalidades clave:
 
-- **Dashboard interactivo:** Interfaz ejecutiva con selectores dinámicos para explorar el volumen de clientes, monitorear correlaciones críticas y visualizar las fronteras de decisión del modelo.
+- **Diagnóstico de churn y exploración de cartera:** Expone el impacto histórico del abandono y el nivel de exposición actual, incorporando selectores dinámicos para explorar el volumen de clientes en cada nivel de riesgo y visualizar las fronteras de decisión del modelo.
 - **Motor prescriptivo de asignación financiera:** Regla de decisión que calcula el Valor Esperado Neto (VEN) por cuenta, aprobando o rechazando la inversión en incentivos según el retorno financiero proyectado.
 - **Priorización automatizada de cuentas (Grid CRM):** A través de una matriz analítica se extrae una muestra del top 5 de clientes de alto valor en riesgo inminente para dirigir campañas de fidelización de pauta pagada o venta consultiva.
 
